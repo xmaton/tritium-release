@@ -15,8 +15,8 @@ The source code is not published. Use is free, including benchmarking and publis
 They need glibc 2.38 or later (Ubuntu 24.04, Debian 13) and, on x86-64, zlib (`libz.so.1`).
 
 ```
-curl -LO https://github.com/xmaton/tritium-release/releases/download/v0.2.0/tritium-linux-$(uname -m)
-curl -LO https://github.com/xmaton/tritium-release/releases/download/v0.2.0/SHA256SUMS
+curl -LO https://github.com/xmaton/tritium-release/releases/download/v0.3.0/tritium-linux-$(uname -m)
+curl -LO https://github.com/xmaton/tritium-release/releases/download/v0.3.0/SHA256SUMS
 sha256sum -c --ignore-missing SHA256SUMS
 chmod +x tritium-linux-$(uname -m)
 ./tritium-linux-$(uname -m) --data DIR     # each DIR/*.parquet as a table, an interactive prompt
